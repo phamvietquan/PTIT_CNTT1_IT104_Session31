@@ -1,0 +1,47 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Tổng quan về ReactJS",
+      "image": "https://limoseo.vn/wp-content/uploads/2023/05/ReactJS-la-gi.jpg",
+      "datePosted": "03/03/2024",
+      "status": true
+    },
+    {
+      "title": "12",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwv8rOphY3Unovq8Rbeq-_lY2PV_PLl5zhQ&s",
+      "content": "12",
+      "status": false,
+      "datePosted": "17/9/2025",
+      "id": 2
+    },
+    {
+      "id": 3,
+      "title": "Bắt đầu với TypeScript",
+      "image": "https://cdn.worldvectorlogo.com/logos/typescript.svg",
+      "datePosted": "15/03/2024",
+      "status": true
+    },
+    {
+      "id": 4,
+      "title": "Hướng dẫn Redux cơ bản",
+      "image": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",
+      "datePosted": "20/03/2024",
+      "status": true
+    },
+    {
+      "id": 5,
+      "title": "Xây dựng REST API với ExpressJS",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png",
+      "datePosted": "25/03/2024",
+      "status": false
+    },
+    {
+      "id": 6,
+      "title": "Tìm hiểu Next.js cho dự án React",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Nextjs-logo.svg",
+      "datePosted": "30/03/2024",
+      "status": true
+    }
+  ]
+}
