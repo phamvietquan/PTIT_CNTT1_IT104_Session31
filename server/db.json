@@ -16,13 +16,6 @@
       "id": 2
     },
     {
-      "id": 3,
-      "title": "Bắt đầu với TypeScript",
-      "image": "https://cdn.worldvectorlogo.com/logos/typescript.svg",
-      "datePosted": "15/03/2024",
-      "status": true
-    },
-    {
       "id": 4,
       "title": "Hướng dẫn Redux cơ bản",
       "image": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",

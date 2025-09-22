@@ -126,7 +126,7 @@ export default function ArticleManagement() {
   };
 
   const [searchKeyword, setSearchKeyword] = useState("");
-  const [isSearching, setIsSearching] = useState(false);
+  const [, setIsSearching] = useState(false);
 
   const handleSearch = async (keyword: string) => {
     setSearchKeyword(keyword);
